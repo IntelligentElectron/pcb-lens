@@ -1,5 +1,12 @@
 # PCB Lens MCP Server
 
+> [!IMPORTANT]
+> **PCB Lens is now part of [Universal Netlist](https://github.com/IntelligentElectron/universal-netlist).**
+> From version 2.0, Universal Netlist reads PCB layouts as well as schematics: Cadence Allegro `.brd`, IPC-2581, Altium `.PcbDoc`, KiCad `.kicad_pcb` and ODB++, with the stackup, placement, routing and design rules of each board.
+> New formats and fixes go to Universal Netlist. An installed PCB Lens keeps working as it is.
+> Two differences to know before you move: Universal Netlist reads a board's design rules from the board file itself, and it does not read a standalone `.dcf` or `.tcfx` constraint file.
+> To move, follow the [Universal Netlist install steps](https://github.com/IntelligentElectron/universal-netlist#install).
+
 The **PCB Lens MCP Server** gives AI agents the tools to understand and review your PCB layouts, for physical design reviews through natural conversations.
 
 It reads IPC-2581 layouts from any EDA tool, and Cadence Allegro boards and constraint files directly on macOS, Linux, and Windows, with no Cadence installation and no EDA license required.
