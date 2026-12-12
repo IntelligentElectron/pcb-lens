@@ -4,6 +4,7 @@
 > **PCB Lens is now part of [Universal Netlist](https://github.com/IntelligentElectron/universal-netlist).**
 > Universal Netlist reads schematics and PCB layouts: Cadence Allegro `.brd`, IPC-2581, Altium `.PcbDoc`, KiCad `.kicad_pcb` and ODB++, with the stackup, placement, routing and design rules of each board.
 > Install it with the [Universal Netlist install steps](https://github.com/IntelligentElectron/universal-netlist#install).
+> [Migrating to 2.0](https://github.com/IntelligentElectron/universal-netlist/blob/main/docs/migrating-to-2.0.md) maps each PCB Lens tool to its Universal Netlist tool.
 
 The **PCB Lens MCP Server** gives AI agents the tools to understand and review your PCB layouts, for physical design reviews through natural conversations.
 
